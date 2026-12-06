@@ -1,0 +1,7 @@
+Model,Accuracy
+Decision Tree,100.0
+AdaBoost,100.0
+Gaussian Naive Bayes,98.67
+Logistic Regression,97.33
+Support Vector Machine,96.0
+K-Nearest Neighbors,94.67
