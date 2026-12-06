@@ -142,13 +142,13 @@ void loop()
     {
         int avgGsr = gsrSum / NUM_SAMPLES;
 
-        // Emotion Classification
-        if (avgGsr < 1500)
+        // Emotion Classification (Matches ML Notebook)
+        if (avgGsr < 200)
         {
             emotion = "CALM";
             advice = "Maintain";
         }
-        else if (avgGsr < 3000)
+        else if (avgGsr < 1000)
         {
             emotion = "NORMAL";
             advice = "Relax";
